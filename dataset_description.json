@@ -1,0 +1,22 @@
+{
+  "Name": "EEG Dataset for Grip-Force-Level Motor Imagery",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Zhao, Jialing"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.21470456",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.21470456"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.21203/rs.3.rs-10454191/v1",
+    "https://zenodo.org/doi/10.5281/zenodo.21470456",
+    "https://doi.org/10.9734/jerr/2026/v28i92010"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
