@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Zhao, Jialing": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21470456",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-10454191/v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.9734/jerr/2026/v28i92010",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001170",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001170",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Dataset for Grip-Force-Level Motor Imagery",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "763 MB (7 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings of motor imagery at different grip-force levels, converted to BIDS from a Zenodo release. The dataset contains 3 Neuroscan recordings from one subject label (about 0.9 h in total, sampled at 1000 Hz), covering a motor imagery task and a resting task. Event markers are included in the events files.",
+  "methods_description": "Original Neuroscan CNT recordings were read with MNE-Python and rewritten as BrainVision float32 files with mne-bids. No filtering, resampling, re-referencing or channel removal was applied. Event markers were exported to events.tsv.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "grip force"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "a248c5b152cb2a76c7d4aa1117e46b9bb0524709f7f70ee932482a99c3942972"
+}
