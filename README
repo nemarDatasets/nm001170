@@ -13,12 +13,12 @@ Zhao, Jialing. "EEG Dataset for Grip-Force-Level Motor Imagery". https://zenodo.
 ## Source
 Upstream record: EEG Dataset for Grip-Force-Level Motor Imagery, https://doi.org/10.5281/zenodo.21470456 (CC-BY-4.0), retrieved 2026-12-05.
 Associated publication: https://doi.org/10.21203/rs.3.rs-10454191/v1
-Participant count: the upstream record states no participant count; the 1 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Participant count: the upstream record's description states no participant count (its paper or other files may); the 1 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
 ## What was converted
 - Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
 - The 3 upstream recording files (Neuroscan CNT) were read with `mne.io.read_raw_cnt` and rewritten as BrainVision files (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and mne-bids. Sampling rate, channel names and units come from the source files (calibrated µV stored in the CNT header); sampling rate(s) in this release: 1000 Hz. Read back from the BrainVision files, the first and the last 30 000 samples of every recording agree with the source to float32 precision (largest relative difference 4.1e-08).
-- No filtering, resampling, re-referencing or channel removal was applied here. Channel types were assigned from the channel names (EOG/ECG/EMG/trigger-like names); all other channels are typed EEG.
+- No filtering, resampling, re-referencing or channel removal was applied here. All channels are typed EEG.
 - Recording dates and subject fields were removed from the headers. Electrode coordinates that the file readers derive from default layouts are not included.
 - 300 event markers stored in the source files are written to `events.tsv` and the `.vmrk` files. Their values are the codes stored in the files; what each code means is described in the upstream record or its publication, not in the files.
 
@@ -26,7 +26,7 @@ Participant count: the upstream record states no participant count; the 1 subjec
 No ethics statement was found in the source record or its publication. The `EthicsApprovals` field is therefore left out.
 
 ## What was left out
-Everything that is not a recording file of the type above: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+Everything in the upstream record that is not one of the recording files above (see the record for its file list). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
 ## Conversion
 
