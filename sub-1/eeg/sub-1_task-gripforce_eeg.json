@@ -1,10 +1,10 @@
 {
-  "TaskName": "gwyrest",
+  "TaskName": "gripforce",
   "Manufacturer": "Neuroscan",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 741.919,
+  "RecordingDuration": 1364.759,
   "RecordingType": "continuous",
   "EEGReference": "n/a",
   "EEGGround": "n/a",

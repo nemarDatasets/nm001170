@@ -14,14 +14,19 @@
     "LongName": "Event sample"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "Description": "Integer index assigned during conversion to each distinct source marker code (see Levels and trial_type).",
     "LongName": "Event marker value",
     "Levels": {
-      "1": "55"
+      "1": "source marker code 11; meaning not documented in the upstream record",
+      "2": "source marker code 12; meaning not documented in the upstream record",
+      "3": "source marker code 21; meaning not documented in the upstream record",
+      "4": "source marker code 22; meaning not documented in the upstream record",
+      "5": "source marker code 31; meaning not documented in the upstream record",
+      "6": "source marker code 32; meaning not documented in the upstream record"
     }
   },
   "trial_type": {
-    "Description": "The type, category, or name of the event.",
+    "Description": "Marker code exactly as stored in the source recording.",
     "LongName": "Event category"
   }
 }

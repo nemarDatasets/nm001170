@@ -1,10 +1,10 @@
 {
-  "TaskName": "gwy",
+  "TaskName": "rest",
   "Manufacturer": "Neuroscan",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 1226.919,
+  "RecordingDuration": 741.919,
   "RecordingType": "continuous",
   "EEGReference": "n/a",
   "EEGGround": "n/a",

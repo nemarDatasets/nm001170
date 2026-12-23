@@ -1,19 +1,25 @@
-1.0.5 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 13 entries are "not documented upstream") (enrich_events).
+1.0.6	2026-12-23
+  - events.json: each value index now states the source marker code it stands for; meanings are not documented upstream.
+  - Recorded the ethics approval quoted from the associated preprint.
+  - Renamed task labels derived from file-name letters to gripforce and rest; signal files are unchanged.
+  - Added the official LICENSE file, pinned the source version and stored the quality report as a regular file.
 
-1.0.4 2026-12-05
+1.0.5	2026-12-06
+  - events.json: column descriptions and Levels for event codes (0 of 13 entries are "not documented upstream").
+
+1.0.4	2026-12-05
   - README: corrected statements about channel types, label provenance, participant count and left-out files.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-05
+1.0.3	2026-12-05
   - README: corrected statements about channel types, label provenance, participant count and left-out files.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-12-05
+1.0.2	2026-12-05
   - README: corrected statements about channel types, label provenance, participant count and left-out files.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -22,5 +28,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - NEMAR BIDS conversion of EEG Dataset for Grip-Force-Level Motor Imagery (DOI 10.5281/zenodo.21470456): Neuroscan CNT recordings rewritten as BrainVision float32.

@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.21470456",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.21470456"
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.21470456",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -17,6 +18,9 @@
     "https://zenodo.org/doi/10.5281/zenodo.21470456",
     "https://doi.org/10.9734/jerr/2026/v28i92010"
   ],
-  "Version": "1.0.5",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.6",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee of Tianjin University of Technology and Education (approval no. 2025-08)."
+  ]
 }

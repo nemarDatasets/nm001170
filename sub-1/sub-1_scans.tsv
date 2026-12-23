@@ -1,4 +1,4 @@
 filename	acq_time
-eeg/sub-1_task-gwy_eeg.vhdr	n/a
-eeg/sub-1_task-gwy_run-2_eeg.vhdr	n/a
-eeg/sub-1_task-gwyrest_eeg.vhdr	n/a
+eeg/sub-1_task-gripforce_eeg.vhdr	n/a
+eeg/sub-1_task-gripforce_run-2_eeg.vhdr	n/a
+eeg/sub-1_task-rest_eeg.vhdr	n/a
