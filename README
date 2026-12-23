@@ -40,3 +40,10 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values we
 ## At a glance
 
 - 1 participant(s); 3 EEG recording(s); task(s): gripforce, rest; device (sidecar): Neuroscan; sampling 1000.0 Hz (values carried over to float32; details in What was converted).
+
+## File layout
+
+- Channels per recording (rows of `channels.tsv`): 60 channels in 3 recording(s).
+- `sub-<label>/eeg/`: recordings with `eeg.json`, `channels.tsv`, `events.tsv` and `events.json`; `sub-<label>/sub-<label>_scans.tsv` lists them.
+- `derivatives/neuralreport/`: automated quality-control report.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`.
