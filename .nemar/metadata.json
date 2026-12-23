@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Grip-Force-Level Motor Imagery",
-  "description": "This dataset contains EEG recordings acquired during motor imagery of different grip-force levels, together with rest recordings. It comprises three recordings from one subject label (about 0.9 hours in total), sampled at 1000 Hz with a Neuroscan system. The data are a BIDS conversion of a Zenodo release, with the original Neuroscan CNT files rewritten as BrainVision float32 files.",
-  "methods_description": "Original Neuroscan CNT recordings (1000 Hz) were read with MNE-Python and rewritten as BrainVision files (IEEE float32) with mne-bids. No filtering, resampling, re-referencing or channel removal was applied. Event markers from the source files were written to events.tsv.",
+  "description": "A BIDS-formatted EEG dataset of grip-force-level motor imagery, converted from a Zenodo release. It contains three 1000 Hz Neuroscan recordings from one participant: two runs of a grip-force motor imagery task and one resting recording. The recordings accompany a preprint on EEG representations and classification of motor imagery at different grip force levels.",
+  "methods_description": "Neuroscan CNT recordings were sampled at 1000 Hz. They were converted to BrainVision float32 files with MNE-Python and mne-bids, without filtering, resampling or re-referencing. Event markers from the source files were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,7 +61,7 @@
     "eeg"
   ],
   "sizes": [
-    "763 MB (8 files)"
+    "763 MB (11 files)"
   ],
   "formats": [
     ".eeg",
@@ -73,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5980e305a68ab28896a1ec068c66eab2626183d8fda5946bc985e74bfd3a85ed"
+  "source_hash": "2524edf9b09f4d1cf4976d70c60d89d3f5629652aa2ff64543554328392088a8"
 }
