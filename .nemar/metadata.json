@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Grip-Force-Level Motor Imagery",
-  "description": "A BIDS-formatted EEG dataset of grip-force-level motor imagery, converted from a Zenodo release. It contains three 1000 Hz Neuroscan recordings from one participant: two runs of a grip-force motor imagery task and one resting recording. The recordings accompany a preprint on EEG representations and classification of motor imagery at different grip force levels.",
-  "methods_description": "Neuroscan CNT recordings were sampled at 1000 Hz. They were converted to BrainVision float32 files with MNE-Python and mne-bids, without filtering, resampling or re-referencing. Event markers from the source files were written to events.tsv.",
+  "description": "A BIDS-formatted EEG dataset of motor imagery at different grip-force levels, recorded with a Neuroscan system at 1000 Hz using 60 EEG channels. This deposit contains three recordings from one participant: two grip-force motor imagery runs and one resting recording. It is a BIDS conversion of a Zenodo release, and the associated preprint reports 12 participants.",
+  "methods_description": "Original Neuroscan CNT recordings were read with MNE-Python and rewritten as BrainVision float32 files with mne-bids. No filtering, resampling, re-referencing or channel removal was applied. The 300 event markers from the source files were written to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,12 +37,12 @@
     {
       "identifier": "10.21203/rs.3.rs-10454191/v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.9734/jerr/2026/v28i92010",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001170",
@@ -73,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2524edf9b09f4d1cf4976d70c60d89d3f5629652aa2ff64543554328392088a8"
+  "source_hash": "acd474aacc5bdaba980474057ede16b6192ee9c6b3d698920e1a8259ec9ad4c1"
 }
