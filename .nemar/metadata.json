@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Grip-Force-Level Motor Imagery",
-  "description": "A BIDS-formatted EEG dataset of motor imagery at different grip-force levels, recorded with a Neuroscan system at 1000 Hz using 60 EEG channels. This deposit contains three recordings from one participant: two grip-force motor imagery runs and one resting recording. It is a BIDS conversion of a Zenodo release, and the associated preprint reports 12 participants.",
-  "methods_description": "Original Neuroscan CNT recordings were read with MNE-Python and rewritten as BrainVision float32 files with mne-bids. No filtering, resampling, re-referencing or channel removal was applied. The 300 event markers from the source files were written to events.tsv.",
+  "description": "EEG recordings from a single participant performing motor imagery of different grip-force levels, together with a resting-state recording. The BIDS conversion contains three Neuroscan CNT recordings (two gripforce runs and one rest) rewritten as BrainVision files at 1000 Hz with 60 EEG channels. It is a subset of a larger study that reports 12 participants in the associated preprint.",
+  "methods_description": "Original recordings were made with a Neuroscan system at 1000 Hz with 60 EEG channels. The CNT files were read with MNE-Python and rewritten as BrainVision float32 files using mne-bids, with no filtering, resampling or re-referencing. 300 event markers were carried over to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,12 +37,12 @@
     {
       "identifier": "10.21203/rs.3.rs-10454191/v1",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.9734/jerr/2026/v28i92010",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001170",
@@ -61,7 +61,7 @@
     "eeg"
   ],
   "sizes": [
-    "763 MB (11 files)"
+    "763 MB (7 files)"
   ],
   "formats": [
     ".eeg",
@@ -73,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "acd474aacc5bdaba980474057ede16b6192ee9c6b3d698920e1a8259ec9ad4c1"
+  "source_hash": "ae46dd67fceea46459dd7b58256c867d7ca7dfdf247c3ab0832ce5632d2ffefc"
 }
