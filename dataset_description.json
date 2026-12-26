@@ -22,5 +22,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of Tianjin University of Technology and Education (approval no. 2025-08)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001170"
 }
